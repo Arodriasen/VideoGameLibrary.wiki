@@ -1,5 +1,3 @@
-# Para desarrolladores
-
 Esta página resume la arquitectura y el flujo de trabajo del proyecto. Para el paso a paso de cómo levantar el entorno, correr los tests y las reglas antes de abrir un PR, la referencia completa es [CONTRIBUTING.md](https://github.com/Arodriasen/VideoGameLibrary/blob/master/CONTRIBUTING.md).
 
 ## Stack
