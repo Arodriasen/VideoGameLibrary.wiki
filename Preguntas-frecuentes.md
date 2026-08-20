@@ -1,5 +1,3 @@
-# Preguntas frecuentes
-
 ### Windows me avisa de que el `.exe` no es seguro (SmartScreen)
 
 El ejecutable no está firmado digitalmente, así que Windows SmartScreen puede mostrar un aviso la primera vez que lo ejecutas. Pulsa "Más información" → "Ejecutar de todas formas". Es un aviso estándar para cualquier ejecutable sin firma, no un indicio de problema real.
