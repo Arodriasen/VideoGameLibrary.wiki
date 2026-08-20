@@ -1,5 +1,3 @@
-# Wiki de VideoGameLibrary
-
 **VideoGameLibrary** es una aplicación de escritorio para Windows que permite catalogar tu colección personal de videojuegos escaneando el código de barras (UPC/EAN) de la caja. Busca automáticamente título, plataforma, género, año y portada, y guarda todo en una base de datos PostgreSQL en la nube (por ejemplo [Neon](https://neon.tech), gratis), para poder acceder a la misma colección desde varios dispositivos.
 
 > ¿Buscas la versión sin nube, con la colección en un archivo SQLite local? Está en [VideoGameLibraryLocal](https://github.com/Arodriasen/VideoGameLibraryLocal).
