@@ -1,5 +1,3 @@
-# Guía de funcionalidades
-
 ## Añadir juegos
 
 - **Escaneo con lector USB o a mano**: un lector de códigos de barras USB funciona como un teclado, así que puedes escanear directamente sobre la barra de escaneo rápido o sobre el campo de código de barras al añadir/editar.
