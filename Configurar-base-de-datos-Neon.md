@@ -2,7 +2,7 @@
 
 VideoGameLibrary guarda tu colección en una base de datos **PostgreSQL** en la nube. No hay ningún servidor propio de la app de por medio: la base de datos es tu propio proyecto, así que nadie más tiene acceso a tus datos. Esto también significa que **se requiere conexión a internet** — no hay modo sin conexión.
 
-Se recomienda [Neon](https://neon.tech) porque tiene un plan gratuito **permanente** (sin tarjeta de crédito) que sobra de sobra para una colección personal, pero cualquier Postgres accesible desde internet sirve igual.
+Se recomienda [Neon](https://neon.tech) porque tiene un plan gratuito **permanente** (sin tarjeta de crédito) que sobra para una colección personal, pero cualquier Postgres accesible desde internet sirve igual.
 
 ## Crear el proyecto en Neon
 
