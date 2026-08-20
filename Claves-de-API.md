@@ -1,5 +1,3 @@
-# Claves de API
-
 La app funciona **sin ninguna clave**: el escaneo usará únicamente UPCitemdb, que no requiere registro. Añadir claves mejora la tasa de acierto y la calidad de los datos (portadas, género, plataforma), pero todas son opcionales y se pueden ir añadiendo con el tiempo desde Ajustes (icono de engranaje) sin reiniciar la app.
 
 | Servicio | Para qué se usa | Dónde conseguirla |
