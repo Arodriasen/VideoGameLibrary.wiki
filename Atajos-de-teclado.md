@@ -1,5 +1,3 @@
-# Atajos de teclado
-
 | Atajo | Qué hace |
 |---|---|
 | `Ctrl + F` | Enfocar el campo de búsqueda de la colección |
